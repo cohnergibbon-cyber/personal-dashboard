@@ -286,6 +286,8 @@ def main():
             close = key not in approx and ((f['cat'] == 's' and d <= MARGIN['s']) or (f['cat'] == 'h' and d == 0))
             if not (a_ok or n_ok or close):
                 continue
+            if f['cat'] == 'e' and not n_ok:
+                continue      # entertainment needs a NAME match: a shared address is usually a co-tenant (restaurant in the same building)
             score = (0 if a_ok else 1, 0 if n_ok else 1, d / MARGIN[f['cat']])
             if best is None or score < best[0]:
                 best = (score, f['cat'], 'address' if a_ok else 'name' if n_ok else 'proximity')

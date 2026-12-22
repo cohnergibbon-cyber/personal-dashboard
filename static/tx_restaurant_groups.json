@@ -4,7 +4,9 @@
   {
    "name": "FB Society",
    "owners": [
-    "^FB .*BEVERAGE HOL"
+    "^FB .*BEVERAGE HOL",
+    "^LEGACY HALL BEVERAGE HOL",
+    "^(SOB|SON OF A BUTCHER) "
    ],
    "brands": [
     {
@@ -30,6 +32,15 @@
     {
      "brand": "Ida Claire",
      "name": "^IDA CL+AIRE\\b"
+    },
+    {
+     "brand": "Legacy Hall",
+     "name": "^LEGACY HALL\\b",
+     "owner": "^LEGACY HALL BEVERAGE HOL"
+    },
+    {
+     "brand": "Son of a Butcher",
+     "name": "^SON OF A BUTCHER\\b"
     }
    ]
   },

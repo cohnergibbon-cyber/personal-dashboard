@@ -390,6 +390,24 @@
    ]
   },
   {
+   "name": "Lettuce Entertain You",
+   "owners": [
+    "^(ABA AUSTIN|1267 RESTAURANT|1269 RESTAURANT)\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Aba",
+     "name": "^ABA\\b",
+     "owner": "^(ABA AUSTIN|1267 RESTAURANT|1269 RESTAURANT)\\b"
+    },
+    {
+     "brand": "Ema",
+     "name": "^(ROTISSERIE )?EMA\\b",
+     "owner": "^(ABA AUSTIN|1267 RESTAURANT|1269 RESTAURANT)\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

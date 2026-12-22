@@ -408,6 +408,52 @@
    ]
   },
   {
+   "name": "Harwood Hospitality Group",
+   "owners": [
+    "^HAPPIEST HOUR LLC",
+    "^HARWOOD ARMS LLC",
+    "^RICO MUNDO LLC",
+    "^MERCAT LLC",
+    "^SAINT ANN CAFE LLC",
+    "^H14 STEAK\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Happiest Hour",
+     "name": "^HAPPIEST HOUR\\b"
+    },
+    {
+     "brand": "Harwood Arms",
+     "name": "^HARWOOD ARMS\\b"
+    },
+    {
+     "brand": "Te Deseo",
+     "name": "^TE DESEO\\b"
+    },
+    {
+     "brand": "Mercat Bistro",
+     "name": "^MERCAT\\b"
+    },
+    {
+     "brand": "Saint Ann",
+     "name": "^SAINT ANN\\b",
+     "owner": "^SAINT ANN CAFE"
+    },
+    {
+     "brand": "NDA / Docent Steak",
+     "name": "^(NDA|DOCENT)\\b"
+    },
+    {
+     "brand": "Magnolias Sous Le Pont",
+     "name": "^MAGNOLIAS SOUS LE PONT\\b"
+    },
+    {
+     "brand": "Babou's",
+     "name": "^BABOU S\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

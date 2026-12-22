@@ -588,6 +588,80 @@
    ]
   },
   {
+   "name": "Far Out Hospitality",
+   "owners": [
+    "^ARMENTA STK\\b",
+    "^FAMILIA ARMENTA\\b",
+    "^FELIPE ARMENTA S\\b",
+    "^KALAMATA SEAFOOD\\b",
+    "^PACIFIC TABLE SOUTHLAKE\\b",
+    "^ODESSA BIG BEND\\b",
+    "^FRENCHY CAFE\\b",
+    "^MARIA S WEST TEXAS\\b",
+    "^MARIA S WATER STREET\\b",
+    "^PRESS CAFE ALEDO\\b",
+    "^VINEGAR & OIL CONCEPTS\\b",
+    "^BLACK OLIVE DOG\\b",
+    "^F1 SMOKEHOUSE UNIVERSITY\\b",
+    "^PANCHO AMERICAN\\b",
+    "^SAUCE DOG\\b",
+    "^20\\d\\d BOSQUE CANTINA\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Cowboy Prime",
+     "name": "^COWBOY PRIME\\b"
+    },
+    {
+     "brand": "Pacific Table",
+     "name": "^PACIFIC TABLE\\b"
+    },
+    {
+     "brand": "Maria's Mexican Kitchen",
+     "name": "^MARIA S MEXICAN KITCHEN\\b",
+     "owner": "^(FAMILIA ARMENTA|MARIA S (WEST TEXAS|WATER STREET))"
+    },
+    {
+     "brand": "Press Cafe",
+     "name": "^PRESS CAFE\\b",
+     "owner": "^(PRESS CAFE ALEDO|VINEGAR & OIL)"
+    },
+    {
+     "brand": "Tavern",
+     "name": "^(THE )?TAVERN BAR & GRILL\\b",
+     "owner": "^BLACK OLIVE DOG"
+    },
+    {
+     "brand": "Little Tavern",
+     "name": "^LITTLE TAVERN\\b",
+     "owner": "^F1 SMOKEHOUSE"
+    },
+    {
+     "brand": "Felipe's Bar & Grill",
+     "name": "^FELIPE S BAR\\b",
+     "owner": "^ODESSA BIG BEND"
+    },
+    {
+     "brand": "Le Margot",
+     "name": "^LE MARGOT\\b"
+    },
+    {
+     "brand": "Towne Grill",
+     "name": "^TOWNE GRILL\\b",
+     "owner": "^PANCHO AMERICAN"
+    },
+    {
+     "brand": "The Grill",
+     "name": "^THE GRILL\\b",
+     "owner": "^SAUCE DOG"
+    },
+    {
+     "brand": "Bosque Cantina",
+     "name": "^BOSQUE CANTINA\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

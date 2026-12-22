@@ -535,6 +535,59 @@
    ]
   },
   {
+   "name": "Guy + Larry Restaurants",
+   "owners": [
+    "^RED ASH LLC",
+    "^KIMBERLY AUSTIN LLC",
+    "^J CARVER ",
+    "^ATX COCINA LLC",
+    "^FRANCOIS AVIGNON ",
+    "^BULEVAR ",
+    "^ROARING FORK ",
+    "^SALTY SOW ",
+    "^SUGARWOLF "
+   ],
+   "brands": [
+    {
+     "brand": "Red Ash",
+     "name": "^RED ASH\\b"
+    },
+    {
+     "brand": "The Kimberly",
+     "name": "^THE KIMBERLY\\b",
+     "owner": "^KIMBERLY AUSTIN"
+    },
+    {
+     "brand": "J Carver's",
+     "name": "^J CARVER"
+    },
+    {
+     "brand": "ATX Cocina",
+     "name": "^ATX COCINA\\b"
+    },
+    {
+     "brand": "Restaurant Francois",
+     "name": "^RESTAURANT FRANCOIS\\b"
+    },
+    {
+     "brand": "Bulevar",
+     "name": "^BULEVAR\\b"
+    },
+    {
+     "brand": "Roaring Fork",
+     "name": "^ROARING FORK\\b"
+    },
+    {
+     "brand": "Salty Sow",
+     "name": "^SALTY SOW\\b"
+    },
+    {
+     "brand": "Sugarwolf",
+     "name": "^SUGAR ?WOLF\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

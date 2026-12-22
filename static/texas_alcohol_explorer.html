@@ -2430,7 +2430,7 @@ function clearGroups() {
 
 function grCompute() {
   var city = document.getElementById('gr-city').value;
-  var groups = {}, auto = {}, total = 0, scoped = 0;
+  var groups = {}, auto = {}, total = 0, seenAddr = {};
   grVenues.forEach(function(v) {
     var c = String(v.location_city || '').toUpperCase().trim();
     if (city && c !== city && !(city === 'FORT WORTH' && c === 'FT WORTH')) return;
@@ -2438,7 +2438,8 @@ function grCompute() {
     // brand-name matches always count; everything else only when it is a restaurant / bar
     var isRest = vtGetType(v.location_name, v.taxpayer_name, vtKeyOf(v.location_address, v.location_city, v.location_zip)) === 'restaurant';
     if (!(cls.how === 'brand' || isRest)) return;
-    scoped++; total += v.t;
+    var ak = opStreetKey(v.location_address) + '|' + String(v.location_zip || '').slice(0, 5);
+    seenAddr[ak] = 1; total += v.t;
     var key, label, brand;
     if (cls.group) { key = 'g:' + cls.group; label = cls.group; brand = cls.brand; }
     else {
@@ -2447,9 +2448,18 @@ function grCompute() {
       key = 'b:' + bk; label = grTitle(bk); brand = null;
       auto[key] = true;
     }
-    var g = groups[key] || (groups[key] = { key: key, name: label, auto: !!auto[key], t: 0, locs: [], brands: {}, other: 0 });
-    g.t += v.t; g.locs.push(v);
-    if (brand) g.brands[brand] = (g.brands[brand] || 0) + v.t; else if (!g.auto) g.other++;
+    var g = groups[key] || (groups[key] = { key: key, name: label, auto: !!auto[key], t: 0, locMap: {}, brands: {}, otherMap: {} });
+    g.t += v.t;
+    // one location per street address: rows from an ownership change are added together
+    var m = g.locMap[ak];
+    if (!m) g.locMap[ak] = { main: v, t: v.t };
+    else { m.t += v.t; if (v.t > m.main.t) m.main = v; }
+    if (brand) g.brands[brand] = (g.brands[brand] || 0) + v.t; else if (!g.auto) g.otherMap[ak] = 1;
+  });
+  Object.keys(groups).forEach(function(k) {
+    var g = groups[k];
+    g.locs = Object.keys(g.locMap).map(function(a) { var m = g.locMap[a]; var o = Object.assign({}, m.main); o.t = m.t; return o; });
+    g.other = Object.keys(g.otherMap).length;
   });
   var list = Object.keys(groups).map(function(k) { return groups[k]; }).filter(function(g) {
     return !g.auto || g.locs.length >= GR_MIN_BRAND_LOCS;
@@ -2461,7 +2471,7 @@ function grCompute() {
     g.avg = g.t / g.locs.length;
   });
   list.sort(function(a, b) { return b.t - a.t; });
-  return { list: list, total: total, venues: scoped, city: city };
+  return { list: list, total: total, venues: Object.keys(seenAddr).length, city: city };
 }
 
 function grBrandsText(g, max) {

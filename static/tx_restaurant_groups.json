@@ -592,12 +592,34 @@
    "brands": [
     {
      "brand": "Mi Cocina",
-     "name": "^MI COCINA\\b"
+     "name": "^MI COCINA\\b(?! DE JALISCO)"
+    },
+    {
+     "brand": "The Mercury",
+     "name": "^THE MERCURY\\b",
+     "owner": "^(MICO 21 CLUB|M CROWD )"
+    },
+    {
+     "brand": "Sushi at The Mercury",
+     "name": "^SUSHI AT THE MERCURY\\b"
+    },
+    {
+     "brand": "Monkey Bar",
+     "name": "^MONKEY BAR\\b",
+     "owner": "^(MICO 21 CLUB|M CROWD )"
+    },
+    {
+     "brand": "Razzoo's Cajun Cafe",
+     "name": "^RAZZOO S\\b"
     },
     {
      "brand": "Taco Diner",
      "name": "^TACO DINER\\b"
     }
+   ],
+   "owners": [
+    "^MICO 21 CLUB",
+    "^M CROWD "
    ]
   },
   {

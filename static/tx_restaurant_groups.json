@@ -719,7 +719,7 @@
    "name": "Lombardi Family Concepts",
    "brands": [
     {
-     "brand": "Bistro 31",
+     "brand": "Bistro 31 / Lounge 31",
      "name": "^BISTRO 31\\b"
     },
     {
@@ -727,13 +727,61 @@
      "name": "^CAFE TOULOUSE\\b"
     },
     {
+     "brand": "Toulouse",
+     "name": "^TOULOUSE\\b",
+     "owner": "^TOULOUSE (LEGACY|KNOX)"
+    },
+    {
      "brand": "Lombardi Cucina Italiana",
      "name": "^LOMBARDI\\b"
     },
     {
-     "brand": "Maison Chinoise",
+     "brand": "Maison Chinoise / Regine's",
      "name": "^MAISON CHINOISE\\b"
+    },
+    {
+     "brand": "JOI",
+     "name": "^JOI\\b",
+     "owner": "^TOULOUSE DOMAIN|^JOI DALLAS"
+    },
+    {
+     "brand": "KAI",
+     "name": "^KAI\\b",
+     "owner": "^BISTRO 31 LEGACY"
+    },
+    {
+     "brand": "Penne Pomodoro",
+     "name": "^PENNE POMODORO\\b"
+    },
+    {
+     "brand": "Taverna",
+     "name": "^TAVERNA\\b",
+     "owner": "^TAVERNA (AUSTIN|DOMAIN|LEGACY|ARMSTRONG)"
+    },
+    {
+     "brand": "Victory Tap",
+     "name": "^VICTORY TAP\\b"
+    },
+    {
+     "brand": "Mar y Sol",
+     "name": "^MAR Y SOL\\b",
+     "owner": "^MARYSOL"
     }
+   ],
+   "owners": [
+    "^CAFE MONACO HPV\\b",
+    "^CAFE TOULOUSE RIVER OAKS\\b",
+    "^TOULOUSE (DOMAIN AUSTIN|LEGACY|KNOX BISTRO)\\b",
+    "^JOI DALLAS\\b",
+    "^BISTRO 31 LEGACY\\b",
+    "^LOMBARDI S LP\\b",
+    "^REGINE HOUSTON\\b",
+    "^MAISON CHINOISE HOUSTON\\b",
+    "^MARYSOL HOUSTON\\b",
+    "^PENNE (PRESTON|SNIDER)\\b",
+    "^TAVERNA (AUSTIN|DOMAIN AUSTIN|LEGACY|ARMSTRONG)\\b",
+    "^MARIPOSA AZUL\\b",
+    "^LOMBARDI SPORTS LOUNGE\\b"
    ]
   },
   {

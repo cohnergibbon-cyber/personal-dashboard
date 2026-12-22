@@ -615,6 +615,11 @@
     {
      "brand": "Taco Diner",
      "name": "^TACO DINER\\b"
+    },
+    {
+     "brand": "Vaqueros BBQ",
+     "name": "^VAQUEROS\\b",
+     "owner": "^M CROWD "
     }
    ],
    "owners": [

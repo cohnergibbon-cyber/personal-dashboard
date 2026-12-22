@@ -770,6 +770,10 @@
     {
      "brand": "Easy Tiger",
      "name": "^EASY TIGER\\b"
+    },
+    {
+     "brand": "Ski Shores Cafe",
+     "name": "^SKI SHORES\\b"
     }
    ],
    "owners": [
@@ -781,7 +785,8 @@
     "^LAMBERT S DOWNTOWN BARBE",
     "^JUNE S BAR LLC",
     "^ET LINC LLC",
-    "^DEEP EDDY CABARET LLC"
+    "^DEEP EDDY CABARET LLC",
+    "^2021 SKI SHORES\\b"
    ]
   },
   {

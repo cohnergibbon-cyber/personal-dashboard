@@ -748,7 +748,7 @@
     },
     {
      "brand": "Pool Burger",
-     "name": "^POOL BURGER\\b"
+     "name": "\\bPOOL BURGER\\b"
     },
     {
      "brand": "Swedish Hill",
@@ -757,6 +757,19 @@
     {
      "brand": "Neighborhood Sushi",
      "name": "^NEIGHBORHOOD SUSHI\\b"
+    },
+    {
+     "brand": "Lambert's Downtown Barbecue",
+     "name": "^LAMBERT S DOWNTOWN\\b"
+    },
+    {
+     "brand": "June's All Day",
+     "name": "^JUNE S BAR\\b",
+     "owner": "^JUNE S BAR LLC"
+    },
+    {
+     "brand": "Easy Tiger",
+     "name": "^EASY TIGER\\b"
     }
    ],
    "owners": [
@@ -764,7 +777,11 @@
     "^SOLAR FEAST\\b",
     "^CLARK S OYSTER BAR LLC",
     "^HOUSTON CLARK S\\b",
-    "^ELIZABETH STREET CAFE LLC"
+    "^ELIZABETH STREET CAFE LLC",
+    "^LAMBERT S DOWNTOWN BARBE",
+    "^JUNE S BAR LLC",
+    "^ET LINC LLC",
+    "^DEEP EDDY CABARET LLC"
    ]
   },
   {

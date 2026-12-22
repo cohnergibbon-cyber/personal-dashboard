@@ -774,6 +774,31 @@
     {
      "brand": "Ski Shores Cafe",
      "name": "^SKI SHORES\\b"
+    },
+    {
+     "brand": "Howard's & Rosie's",
+     "name": "^HOWARD S( &)? ROSIE S\\b"
+    },
+    {
+     "brand": "Sammie's Italian",
+     "name": "^SAMMIE S ITALIAN\\b"
+    },
+    {
+     "brand": "Pecan Square Cafe",
+     "name": "^PECAN SQUARE CAFE\\b"
+    },
+    {
+     "brand": "Lou's",
+     "name": "^LOU S (BARTON SPRINGS|BODEGA|EASTSIDE)\\b"
+    },
+    {
+     "brand": "June's All Day",
+     "name": "^JUNE S ALL DAY\\b"
+    },
+    {
+     "brand": "MML Catering (Word of Mouth)",
+     "name": "^WORD OF MOUTH\\b",
+     "owner": "\\bMML\\b"
     }
    ],
    "owners": [
@@ -786,7 +811,13 @@
     "^JUNE S BAR LLC",
     "^ET LINC LLC",
     "^DEEP EDDY CABARET LLC",
-    "^2021 SKI SHORES\\b"
+    "^2021 SKI SHORES\\b",
+    "^HOWARD S BAR LLC",
+    "^SAMMIE S ITALIAN LLC",
+    "^PSC PARTNERS LLC",
+    "^MML ",
+    "^LOU S BODEGA",
+    "^WORD OF MOUTH MML"
    ]
   },
   {

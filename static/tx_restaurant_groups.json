@@ -245,13 +245,60 @@
      "name": "^HUDSON HOUSE\\b"
     },
     {
-     "brand": "Drake's Hollywood",
-     "name": "\\bDRAKE S (HOLLYWOOD|DALLAS)\\b"
+     "brand": "Anchor Sushi Bar",
+     "name": "^ANCHOR SUSHI BAR\\b"
+    },
+    {
+     "brand": "Brentwood",
+     "name": "^BRENTWOOD\\b",
+     "owner": "^BRENTWOOD (SNIDER|NORTH DALLAS)"
     },
     {
      "brand": "Jack & Harry's",
      "name": "^JACK & HARRY S\\b"
+    },
+    {
+     "brand": "Bar Sardine",
+     "name": "^BAR SARDINE\\b"
+    },
+    {
+     "brand": "Drake's Hollywood",
+     "name": "\\bDRAKE S (HOLLYWOOD|DALLAS)\\b"
+    },
+    {
+     "brand": "El Molino",
+     "name": "^EL MOLINO\\b",
+     "owner": "^(VHG |ANCHOR FISHBAR)"
+    },
+    {
+     "brand": "Ten Ramen",
+     "name": "^TEN RAMEN\\b"
+    },
+    {
+     "brand": "Slider & Blues",
+     "name": "^SLIDER & BLUES\\b"
+    },
+    {
+     "brand": "Tei-An",
+     "name": "^TEI ?AN\\b"
+    },
+    {
+     "brand": "Maitre D",
+     "name": "^MAITRE D\\b"
+    },
+    {
+     "brand": "D.L. Mack's",
+     "name": "^D ?L MACK"
     }
+   ],
+   "owners": [
+    "^VHG ",
+    "^ANCHOR FISHBAR",
+    "^HUDSON HOUSE ",
+    "^HH RESTAURANT HOLDINGS",
+    "^DL MACK S",
+    "^DRAKES DLM",
+    "^BRENTWOOD (SNIDER|NORTH DALLAS)"
    ]
   },
   {

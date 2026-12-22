@@ -1002,6 +1002,43 @@
    ]
   },
   {
+   "name": "UNCO",
+   "owners": [
+    "^UNCO ",
+    "^CULPEPPER RESTAURANT LLC",
+    "^HERO DALLAS\\b",
+    "^HG SPLY ",
+    "^8020 RESTAURANT\\b",
+    "^FC SUGAR\\b",
+    "^LEELA S THREE\\b"
+   ],
+   "brands": [
+    {
+     "brand": "HG Sply Co.",
+     "name": "^HG SPLY\\b"
+    },
+    {
+     "brand": "Hero",
+     "name": "^HERO$",
+     "owner": "^HERO DALLAS"
+    },
+    {
+     "brand": "Culpepper Cattle Co.",
+     "name": "^CULPEPPER\\b",
+     "owner": "^(UNCO|CULPEPPER RESTAURANT)"
+    },
+    {
+     "brand": "Leela's / Milli",
+     "name": "^LEELA (S|&)\\b",
+     "owner": "^(FC SUGAR|LEELA S THREE)"
+    },
+    {
+     "brand": "Standard Service",
+     "name": "^(THE )?STANDARD SERVICE\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

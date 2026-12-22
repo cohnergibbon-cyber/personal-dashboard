@@ -573,7 +573,18 @@
     {
      "brand": "Swedish Hill",
      "name": "^SWEDISH HILL\\b"
+    },
+    {
+     "brand": "Neighborhood Sushi",
+     "name": "^NEIGHBORHOOD SUSHI\\b"
     }
+   ],
+   "owners": [
+    "^2012 JEFFREY S\\b",
+    "^SOLAR FEAST\\b",
+    "^CLARK S OYSTER BAR LLC",
+    "^HOUSTON CLARK S\\b",
+    "^ELIZABETH STREET CAFE LLC"
    ]
   },
   {

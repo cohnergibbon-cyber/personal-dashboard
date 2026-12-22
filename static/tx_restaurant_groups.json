@@ -454,6 +454,44 @@
    ]
   },
   {
+   "name": "Reach Hospitality",
+   "owners": [
+    "^PIE TAP ",
+    "^TACO LINGO ",
+    "^THE MEXICAN DESIGN DISTRICT\\b",
+    "^EVELYN LLC\\b",
+    "^BT DALLAS LLC\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Pie Tap",
+     "name": "^PIE TAP\\b"
+    },
+    {
+     "brand": "TacoLingo",
+     "name": "^TACO ?LINGO\\b"
+    },
+    {
+     "brand": "The Mexican",
+     "name": "^THE MEXICAN\\b",
+     "owner": "^THE MEXICAN"
+    },
+    {
+     "brand": "Evelyn Steakhouse",
+     "name": "^EVELYN\\b",
+     "owner": "^EVELYN LLC"
+    },
+    {
+     "brand": "Black Tap",
+     "name": "^BLACK TAP\\b"
+    },
+    {
+     "brand": "Wild Peckers",
+     "name": "^WILD PECKERS?\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

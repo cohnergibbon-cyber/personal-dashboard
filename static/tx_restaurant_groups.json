@@ -1029,7 +1029,7 @@
     },
     {
      "brand": "Leela's / Milli",
-     "name": "^LEELA (S|&)\\b",
+     "name": "^LEELA( S| &)",
      "owner": "^(FC SUGAR|LEELA S THREE)"
     },
     {

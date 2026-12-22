@@ -492,6 +492,49 @@
    ]
   },
   {
+   "name": "Emmer & Rye Hospitality",
+   "owners": [
+    "^CHAZ 13 LLC",
+    "^ALMANAC 13 LLC",
+    "^CANJE 19 LLC",
+    "^NOLE 13 LLC",
+    "^PB LADINO LLC"
+   ],
+   "brands": [
+    {
+     "brand": "Emmer & Rye",
+     "name": "^EMMER (AND|&) RYE\\b"
+    },
+    {
+     "brand": "Hestia",
+     "name": "^HESTIA\\b",
+     "owner": "^ALMANAC 13"
+    },
+    {
+     "brand": "Canje",
+     "name": "^CANJE\\b"
+    },
+    {
+     "brand": "Ezov",
+     "name": "^EZOV\\b"
+    },
+    {
+     "brand": "Ladino",
+     "name": "^LADINO\\b",
+     "owner": "^PB LADINO"
+    },
+    {
+     "brand": "Pullman Market (Isidore, Mezquite, Fife & Farro, Nicosi)",
+     "name": "^(PEARL|PULLMAN) MARKET\\b",
+     "owner": "^(PEARL|PULLMAN) MARKET LLC"
+    },
+    {
+     "brand": "Barberry",
+     "name": "^BARBERRY\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

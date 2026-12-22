@@ -795,6 +795,213 @@
    ]
   },
   {
+   "name": "Local Favorite Restaurants",
+   "owners": [
+    "^EL FENIX (CORPORATION|LICENSE SUB)\\b",
+    "^FIREBIRD DOWNTOWN\\b",
+    "^EF MCKINNEY\\b",
+    "^SNUFFER S RESTAURANTS\\b",
+    "^TAQUERIA LA VENTANA LLC",
+    "^3012NHA\\b",
+    "^MESO MAYA (II )?LLC",
+    "^VILLAGE BURGER BAR LLC",
+    "^EAT UP CONCEPTS\\b",
+    "^UNA WV\\b",
+    "^LFR ",
+    "^ROOT BEER "
+   ],
+   "brands": [
+    {
+     "brand": "El Fenix",
+     "name": "^EL FENIX\\b",
+     "owner": "^(EL FENIX (CORPORATION|LICENSE SUB)|FIREBIRD DOWNTOWN|EF MCKINNEY)"
+    },
+    {
+     "brand": "Meso Maya",
+     "name": "^MESO MAYA\\b"
+    },
+    {
+     "brand": "Taqueria La Ventana",
+     "name": "^(TAQUERIA )?LA VENTANA\\b",
+     "owner": "^(TAQUERIA LA VENTANA|3012NHA)"
+    },
+    {
+     "brand": "Snuffer's",
+     "name": "^SNUFFER S\\b"
+    },
+    {
+     "brand": "Village Burger Bar",
+     "name": "^VILLAGE BURGER BAR\\b"
+    },
+    {
+     "brand": "Twisted Root Burger Co",
+     "name": "^TWISTED ROOT\\b",
+     "owner": "^ROOT BEER "
+    },
+    {
+     "brand": "Wok Star",
+     "name": "^WOK ?STAR\\b"
+    },
+    {
+     "brand": "Jeng Chi",
+     "name": "^JENG CHI\\b",
+     "owner": "^LFR "
+    },
+    {
+     "brand": "Del Toro BBQ",
+     "name": "^DEL TORO BBQ\\b"
+    },
+    {
+     "brand": "UnaVida",
+     "name": "^UNA ?VIDA\\b"
+    }
+   ]
+  },
+  {
+   "name": "Flavor Hook",
+   "owners": [
+    "^RED BLOODED LLC",
+    "^RED MEAT RULES\\b",
+    "^8220 WESTCHESTER\\b",
+    "^2130 INTERNATIONAL\\b",
+    "^NHS (OAKLAWN|VILLAGE)\\b",
+    "^5027 WEST LOVERS LANE\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Town Hearth",
+     "name": "^TOWN HEARTH\\b"
+    },
+    {
+     "brand": "Neighborhood Services",
+     "name": "^NEIGHBORHOOD SERVICES\\b",
+     "owner": "^(NHS|5027 WEST LOVERS)"
+    },
+    {
+     "brand": "Montlake Cut",
+     "name": "^MONTLAKE CUT\\b"
+    },
+    {
+     "brand": "National Anthem / Brass Ram",
+     "name": "^(NATIONAL ANTHEM|BRASS RAM)\\b",
+     "owner": "^2130 INTERNATIONAL"
+    },
+    {
+     "brand": "Royal Bastard",
+     "name": "^ROYAL BASTARD\\b",
+     "owner": "^RED MEAT RULES"
+    }
+   ]
+  },
+  {
+   "name": "SBBC Hospitium",
+   "owners": [
+    "^SBBC ",
+    "^MUSUME ",
+    "^ROCK LIBATIONS\\b",
+    "^RH BEV 1\\b",
+    "^WADES LANDING\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Musume",
+     "name": "^MUSUME\\b"
+    },
+    {
+     "brand": "Felix Culpa",
+     "name": "^FELIX CULPA\\b"
+    },
+    {
+     "brand": "PM Lounge",
+     "name": "^PM LOUNGE\\b"
+    },
+    {
+     "brand": "Wade's Landing",
+     "name": "^WADE S LANDING\\b"
+    },
+    {
+     "brand": "Chop Shop",
+     "name": "^CHOP SHOP\\b",
+     "owner": "^ROCK LIBATIONS"
+    },
+    {
+     "brand": "Barcadia",
+     "name": "^BARCADIA\\b",
+     "owner": "^BARCADIA BAR & GRILL"
+    },
+    {
+     "brand": "Bread Winners",
+     "name": "^BREAD WINNERS\\b"
+    },
+    {
+     "brand": "Sky Lounge",
+     "name": "^SKY LOUNGE\\b",
+     "owner": "^3M HOSPITALITY"
+    }
+   ]
+  },
+  {
+   "name": "DRG Concepts",
+   "owners": [
+    "^WICKED BUTCHER 1\\b",
+    "^DALLAS STEAK AND CHOP HOUSE\\b",
+    "^WILD SALSA ",
+    "^DFM DOWNTOWN DALLAS\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Wicked Butcher",
+     "name": "^WICKED BUTCHER\\b"
+    },
+    {
+     "brand": "Wild Salsa",
+     "name": "^WILD SALSA\\b"
+    },
+    {
+     "brand": "Neon Cactus",
+     "name": "^NEON CACTUS\\b",
+     "owner": "^WILD SALSA"
+    },
+    {
+     "brand": "Dallas Fish Market / Chop House Burger",
+     "name": "^DALLAS (FISH MARKET|CHOP HOUSE)\\b|^CHOP HOUSE BURGER\\b"
+    }
+   ]
+  },
+  {
+   "name": "Mad Dogs Restaurant Group",
+   "owners": [
+    "^MD (CROCKETT|RIVERWALK|BEVCO)\\b",
+    "^CASA CATRINA GROUP\\b",
+    "^LITTLE RHEIN PROST HAUS\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Crockett Tavern / Alamo Plaza",
+     "name": "^CROCKETT TAVERN\\b",
+     "owner": "^MD CROCKETT"
+    },
+    {
+     "brand": "On the Bend",
+     "name": "^ON THE BEND\\b",
+     "owner": "^MD RIVERWALK"
+    },
+    {
+     "brand": "Mad Dogs British Pub",
+     "name": "^(MAD DOG|MD BEVCO)\\b",
+     "owner": "^MD BEVCO"
+    },
+    {
+     "brand": "Casa Catrina",
+     "name": "^CASA CATRINA\\b"
+    },
+    {
+     "brand": "Little Rhein Prost Haus",
+     "name": "^LITTLE RHEIN\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

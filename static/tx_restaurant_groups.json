@@ -349,6 +349,47 @@
    ]
   },
   {
+   "name": "33 Restaurant Group",
+   "owners": [
+    "^UB33 ",
+    "^S&S 33 ",
+    "^33 X ",
+    "^COASTAL 33 ",
+    "^ROSSA 33 "
+   ],
+   "brands": [
+    {
+     "brand": "Union Bear",
+     "name": "^UNION BEAR\\b"
+    },
+    {
+     "brand": "Seager & Sons",
+     "name": "^SEAGER (&|AND) SONS\\b"
+    },
+    {
+     "brand": "The Yard",
+     "name": "^THE YARD\\b",
+     "owner": "^33 X "
+    },
+    {
+     "brand": "Suburban Yacht Club",
+     "name": "^SUBURBAN YACHT CLUB\\b"
+    },
+    {
+     "brand": "Taverna Rossa",
+     "name": "^TAVERNA ROSSA\\b"
+    },
+    {
+     "brand": "Cadillac Pizza Pub",
+     "name": "^CADILLAC PIZZA PUB\\b"
+    },
+    {
+     "brand": "Heritage Pizza",
+     "name": "^HERITAGE PIZZ"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

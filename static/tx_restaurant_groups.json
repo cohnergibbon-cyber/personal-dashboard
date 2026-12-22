@@ -302,6 +302,53 @@
    ]
   },
   {
+   "name": "Duro Hospitality",
+   "owners": [
+    "^DURO .*BEVCO",
+    "^THE CHARLES BEVERAGE",
+    "^MISTER CHARLES BEVCO",
+    "^CHARLIE S BEVCO",
+    "^EL CARLOS BEVCO"
+   ],
+   "brands": [
+    {
+     "brand": "The Charles",
+     "name": "^(THE |BAR )?CHARLES\\b",
+     "owner": "^THE CHARLES BEVERAGE"
+    },
+    {
+     "brand": "Mister Charles",
+     "name": "^MISTER CHARLES\\b"
+    },
+    {
+     "brand": "Sister",
+     "name": "^SISTER\\b",
+     "owner": "^CHARLIE S BEVCO"
+    },
+    {
+     "brand": "Cafe Duro",
+     "name": "^(CAFE DURO|DURO COASTAL)\\b"
+    },
+    {
+     "brand": "El Carlos Elegante",
+     "name": "^EL CARLOS\\b"
+    },
+    {
+     "brand": "The Chumley House",
+     "name": "^(THE )?CHUMLEY HOUSE\\b"
+    },
+    {
+     "brand": "Norman's",
+     "name": "^NORMAN S\\b",
+     "owner": "^DURO "
+    },
+    {
+     "brand": "Scilla",
+     "name": "^SCILLA\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

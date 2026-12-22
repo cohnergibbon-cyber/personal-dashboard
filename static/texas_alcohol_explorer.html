@@ -2439,7 +2439,7 @@ function grCompute() {
     var isRest = vtGetType(v.location_name, v.taxpayer_name, vtKeyOf(v.location_address, v.location_city, v.location_zip)) === 'restaurant';
     if (!(cls.how === 'brand' || isRest)) return;
     var ak = opStreetKey(v.location_address) + '|' + String(v.location_zip || '').slice(0, 5);
-    seenAddr[ak] = 1; total += v.t;
+    seenAddr[ak + '|' + grBrandKey(v.location_name)] = 1; total += v.t;
     var key, label, brand;
     if (cls.group) { key = 'g:' + cls.group; label = cls.group; brand = cls.brand; }
     else {
@@ -2451,10 +2451,11 @@ function grCompute() {
     var g = groups[key] || (groups[key] = { key: key, name: label, auto: !!auto[key], t: 0, locMap: {}, brands: {}, otherMap: {} });
     g.t += v.t;
     // one location per street address: rows from an ownership change are added together
-    var m = g.locMap[ak];
-    if (!m) g.locMap[ak] = { main: v, t: v.t };
+    var lk = ak + '|' + (brand || grBrandKey(v.location_name));   // same address AND same restaurant
+    var m = g.locMap[lk];
+    if (!m) g.locMap[lk] = { main: v, t: v.t };
     else { m.t += v.t; if (v.t > m.main.t) m.main = v; }
-    if (brand) g.brands[brand] = (g.brands[brand] || 0) + v.t; else if (!g.auto) g.otherMap[ak] = 1;
+    if (brand) g.brands[brand] = (g.brands[brand] || 0) + v.t; else if (!g.auto) g.otherMap[lk] = 1;
   });
   Object.keys(groups).forEach(function(k) {
     var g = groups[k];

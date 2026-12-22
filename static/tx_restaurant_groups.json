@@ -736,7 +736,8 @@
     },
     {
      "brand": "Clark's Oyster Bar",
-     "name": "^CLARK S (OYSTER BAR|HOUSTON)\\b"
+     "name": "^CLARK S\\b",
+     "owner": "^((DALLAS|HOUSTON) CLARK S|CLARK S OYSTER BAR LLC)"
     },
     {
      "brand": "Perla's",
@@ -764,8 +765,8 @@
     },
     {
      "brand": "June's All Day",
-     "name": "^JUNE S BAR\\b",
-     "owner": "^JUNE S BAR LLC"
+     "name": "^JUNE S\\b",
+     "owner": "^(20\\d\\d JUNE S|JUNE S BAR)"
     },
     {
      "brand": "Easy Tiger",
@@ -817,7 +818,10 @@
     "^PSC PARTNERS LLC",
     "^MML 20\\d\\d ",
     "^LOU S BODEGA",
-    "^WORD OF MOUTH MML"
+    "^WORD OF MOUTH MML",
+    "^DALLAS CLARK S\\b",
+    "^20\\d\\d JUNE S\\b",
+    "^DALLAS NEIGHBORHOOD SUSHI\\b"
    ]
   },
   {

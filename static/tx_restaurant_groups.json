@@ -673,6 +673,128 @@
    ]
   },
   {
+   "name": "Berg Hospitality Group",
+   "owners": [
+    "^B & [BR] BUTCHERS\\b",
+    "^CAFE BEN\\b",
+    "^911 HEIGHTS LLC",
+    "^THE DOCKS LLC",
+    "^SL ITALIA LLC",
+    "^AUTRY PARK [12] LLC",
+    "^MAYAHUEL LLC"
+   ],
+   "brands": [
+    {
+     "brand": "B&B Butchers",
+     "name": "^B ?& ?B BUTCHERS\\b",
+     "owner": "^B & [BR] BUTCHERS"
+    },
+    {
+     "brand": "The Annie Cafe & Bar",
+     "name": "^THE ANNIE\\b"
+    },
+    {
+     "brand": "Trattoria Sofia",
+     "name": "^TRATTORIA SOFIA\\b"
+    },
+    {
+     "brand": "Prime 131",
+     "name": "^PRIME 131\\b"
+    },
+    {
+     "brand": "B.B. Italia",
+     "name": "^B ?B ITALIA\\b"
+    },
+    {
+     "brand": "Annabelle Brasserie",
+     "name": "^ANNABELLE\\b",
+     "owner": "^AUTRY PARK"
+    },
+    {
+     "brand": "Turner's Cut",
+     "name": "^TURNER S CUT\\b"
+    },
+    {
+     "brand": "Real Agave",
+     "name": "^REAL AGAVE\\b",
+     "owner": "^MAYAHUEL LLC"
+    },
+    {
+     "brand": "Emilia's Havana",
+     "name": "^EMILIA S HAVANA\\b"
+    }
+   ]
+  },
+  {
+   "name": "Western Addition Restaurant Group",
+   "owners": [
+    "^WESTERN ADDITION BEV\\b"
+   ],
+   "brands": [
+    {
+     "brand": "il Bracco",
+     "name": "^(IL BRACCO|WESTERN ADDITION BEV)\\b",
+     "owner": "^WESTERN ADDITION"
+    },
+    {
+     "brand": "Balboa Surf Club",
+     "name": "^BALBOA SURF CLUB\\b"
+    },
+    {
+     "brand": "Bobbie's Airway Grill",
+     "name": "^BOBBIE S AIRWAY\\b"
+    }
+   ]
+  },
+  {
+   "name": "Scratch Hospitality",
+   "owners": [
+    "^FSH MAGNOLIA 701\\b",
+    "^CLAY PIGEON FOOD & DRINK\\b",
+    "^3P ITALIAN\\b",
+    "^BARN D LLC"
+   ],
+   "brands": [
+    {
+     "brand": "Walloon's",
+     "name": "^(WALLOON S|FSH MAGNOLIA 701)\\b"
+    },
+    {
+     "brand": "Clay Pigeon",
+     "name": "^CLAY PIGEON\\b"
+    },
+    {
+     "brand": "Piattello",
+     "name": "^PIATTELLO\\b"
+    },
+    {
+     "brand": "Provender Hall",
+     "name": "^PROVENDER HALL\\b"
+    }
+   ]
+  },
+  {
+   "name": "Southerleigh Hospitality Group",
+   "owners": [
+    "^JLB OPERATIONS\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Southerleigh",
+     "name": "^SOUTHERLEIGH\\b",
+     "owner": "^JLB OPERATIONS"
+    },
+    {
+     "brand": "Brasserie Mon Chou Chou",
+     "name": "^(BRASSERIE )?MON CHOU CHOU\\b"
+    },
+    {
+     "brand": "Haute South",
+     "name": "^HAUTE SOUTH\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "
@@ -805,6 +927,10 @@
     {
      "brand": "Houston's",
      "name": "^HOUSTON S\\b"
+    },
+    {
+     "brand": "Westheimer Five Grill",
+     "name": "^WESTHEIMER FIVE\\b"
     }
    ]
   },

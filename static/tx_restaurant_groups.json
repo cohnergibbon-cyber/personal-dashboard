@@ -1,0 +1,784 @@
+{
+ "_about": "Restaurant groups for the Groups tab. Venue and owner names are matched after cleaning: uppercase, anything that is not a letter, digit or & becomes a space (so CHILI'S is CHILI S). 'name' and 'owner' are regular expressions. A brand rule with an 'owner' only applies when the owner matches too. 'owners' on a group claims every venue of those owners. Groups are checked in order; the first match wins. Groups reflect brand affiliation (franchised locations included), not legal ownership.",
+ "groups": [
+  {
+   "name": "FB Society",
+   "owners": [
+    "^FB .*BEVERAGE HOL"
+   ],
+   "brands": [
+    {
+     "brand": "Haywire",
+     "name": "^HAYWIRE\\b"
+    },
+    {
+     "brand": "Mexican Sugar",
+     "name": "^MEXICAN SUGAR\\b"
+    },
+    {
+     "brand": "Sixty Vines",
+     "name": "^SIXTY VINES\\b"
+    },
+    {
+     "brand": "Whiskey Cake",
+     "name": "^WHISKEY CAKE\\b"
+    },
+    {
+     "brand": "The Ranch at Las Colinas",
+     "name": "^THE RANCH AT LAS COLINAS\\b"
+    },
+    {
+     "brand": "Ida Claire",
+     "name": "^IDA CL+AIRE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Darden Restaurants",
+   "owners": [
+    "^RARE HOSPITALITY",
+    "^OLIVE GARDEN (OF TEXAS|HOLDINGS)",
+    "^CAPITAL GRILLE HOLDINGS",
+    "^EDDIE V S HOLDINGS",
+    "^YARD HOUSE USA",
+    "^CHEDDAR S CASUAL CAFE",
+    "^CHUY S OPCO",
+    "^SEASONS 52 HOLDINGS",
+    "^RCSH OPERATIONS"
+   ],
+   "brands": [
+    {
+     "brand": "Olive Garden",
+     "name": "^(THE )?OLIVE GARDEN\\b"
+    },
+    {
+     "brand": "LongHorn Steakhouse",
+     "name": "^LONGHORN STEAK ?HOUSE\\b"
+    },
+    {
+     "brand": "The Capital Grille",
+     "name": "^(THE )?CAPITAL GRILLE\\b"
+    },
+    {
+     "brand": "Eddie V's",
+     "name": "^EDDIE V S\\b"
+    },
+    {
+     "brand": "Wildfish Seafood Grille",
+     "name": "^WILDFISH\\b"
+    },
+    {
+     "brand": "Yard House",
+     "name": "^YARD HOUSE\\b"
+    },
+    {
+     "brand": "Cheddar's",
+     "name": "^CHEDDAR ?S\\b"
+    },
+    {
+     "brand": "Chuy's",
+     "name": "^CHUY S\\b",
+     "owner": "^CHUY S OPCO"
+    },
+    {
+     "brand": "Seasons 52",
+     "name": "^SEASON ?S 52\\b"
+    },
+    {
+     "brand": "Ruth's Chris Steak House",
+     "name": "^RUTH S CHRIS\\b"
+    },
+    {
+     "brand": "Bahama Breeze",
+     "name": "^BAHAMA BREEZE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Brinker International",
+   "owners": [
+    "^CHILI S BEVERAGE",
+    "^MAGGIANO S BEVERAGE"
+   ],
+   "brands": [
+    {
+     "brand": "Chili's",
+     "name": "^CHILL?I ?S\\b"
+    },
+    {
+     "brand": "Maggiano's",
+     "name": "^MAGGIANO( S)?\\b"
+    }
+   ]
+  },
+  {
+   "name": "Texas Roadhouse, Inc.",
+   "brands": [
+    {
+     "brand": "Texas Roadhouse",
+     "name": "^TEXAS ROADHOUSE\\b"
+    },
+    {
+     "brand": "Bubba's 33",
+     "name": "^BUBBA S 33\\b"
+    }
+   ]
+  },
+  {
+   "name": "Landry's, Inc.",
+   "owners": [
+    "^LANDRY S ",
+    "^WILLIE G S POST OAK",
+    "^SALTGRASS INC",
+    "^DF BEVERAGE CORP",
+    "^RAINFOREST CAFE"
+   ],
+   "brands": [
+    {
+     "brand": "Saltgrass Steak House",
+     "name": "^SALTGRASS\\b"
+    },
+    {
+     "brand": "Mastro's",
+     "name": "^MASTRO S\\b"
+    },
+    {
+     "brand": "Del Frisco's Double Eagle",
+     "name": "^DEL FRISCO S DOUBLE EAGLE\\b"
+    },
+    {
+     "brand": "Morton's",
+     "name": "^MORTON S (OF CHICAGO|THE STEAKHOUSE|GRILL)\\b"
+    },
+    {
+     "brand": "Vic & Anthony's",
+     "name": "^VIC & ANTHONY S\\b"
+    },
+    {
+     "brand": "Brenner's",
+     "name": "^BRENNER S\\b"
+    },
+    {
+     "brand": "La Griglia",
+     "name": "^LA GRIGLIA\\b"
+    },
+    {
+     "brand": "Grotto",
+     "name": "^GROTTO\\b"
+    },
+    {
+     "brand": "Landry's Seafood",
+     "name": "^LANDRY S\\b"
+    },
+    {
+     "brand": "Chart House",
+     "name": "^CHART HOUSE\\b"
+    },
+    {
+     "brand": "Rainforest Cafe",
+     "name": "^RAINFOREST CAFE\\b"
+    },
+    {
+     "brand": "Bubba Gump",
+     "name": "^BUBBA GUMP\\b"
+    },
+    {
+     "brand": "Willie G's",
+     "name": "^WILLIE G S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Pappas Restaurants",
+   "owners": [
+    "^PAPPAS (RESTAURANTS|BAR B Q)"
+   ],
+   "brands": [
+    {
+     "brand": "Pappadeaux Seafood Kitchen",
+     "name": "^PAPPADE?A?UX\\b"
+    },
+    {
+     "brand": "Pappasito's Cantina",
+     "name": "^PAPPASITO ?S\\b"
+    },
+    {
+     "brand": "Pappas Bros. Steakhouse",
+     "name": "^PAPPAS BRO(S|THERS)\\b"
+    },
+    {
+     "brand": "Pappas Seafood House",
+     "name": "^PAPPAS SEAFOOD\\b"
+    },
+    {
+     "brand": "Pappas Bar-B-Q",
+     "name": "^PAPPAS BAR B Q\\b"
+    },
+    {
+     "brand": "Pappas Burger",
+     "name": "^PAPPAS BURGER\\b"
+    }
+   ]
+  },
+  {
+   "name": "Perry's Restaurants",
+   "owners": [
+    "^PERRY S RESTAURANTS",
+    "^CARVE RESTAURANTS"
+   ],
+   "brands": [
+    {
+     "brand": "Perry's Steakhouse & Grille",
+     "name": "^PERRY S (STEAK|GRILL)"
+    },
+    {
+     "brand": "Carve American Grille",
+     "name": "^CARVE AMERICAN GRILLE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Vandelay Hospitality Group",
+   "brands": [
+    {
+     "brand": "Hudson House",
+     "name": "^HUDSON HOUSE\\b"
+    },
+    {
+     "brand": "Drake's Hollywood",
+     "name": "\\bDRAKE S (HOLLYWOOD|DALLAS)\\b"
+    },
+    {
+     "brand": "Jack & Harry's",
+     "name": "^JACK & HARRY S\\b"
+    }
+   ]
+  },
+  {
+   "name": "The Cheesecake Factory / Fox Restaurant Concepts",
+   "owners": [
+    "^FRC "
+   ],
+   "brands": [
+    {
+     "brand": "The Cheesecake Factory",
+     "name": "^(THE )?(HOUSTON )?CHEESECAKE FACTORY\\b"
+    },
+    {
+     "brand": "North Italia",
+     "name": "^NORTH ITALIA\\b"
+    },
+    {
+     "brand": "North Italia",
+     "name": "^NORTH\\b",
+     "owner": "^FRC "
+    },
+    {
+     "brand": "The Henry",
+     "name": "^THE HENRY\\b",
+     "owner": "^FRC "
+    },
+    {
+     "brand": "Culinary Dropout",
+     "name": "^CULINARY DROPOUT\\b"
+    },
+    {
+     "brand": "Flower Child",
+     "name": "^FLOWER CHILD\\b"
+    }
+   ]
+  },
+  {
+   "name": "Northland Properties",
+   "brands": [
+    {
+     "brand": "Moxies",
+     "name": "^MOXIE S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Lombardi Family Concepts",
+   "brands": [
+    {
+     "brand": "Bistro 31",
+     "name": "^BISTRO 31\\b"
+    },
+    {
+     "brand": "Cafe Toulouse",
+     "name": "^CAFE TOULOUSE\\b"
+    },
+    {
+     "brand": "Lombardi Cucina Italiana",
+     "name": "^LOMBARDI\\b"
+    },
+    {
+     "brand": "Maison Chinoise",
+     "name": "^MAISON CHINOISE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Hillstone Restaurant Group",
+   "owners": [
+    "^HILLSTONE RESTAURANT GROUP"
+   ],
+   "brands": [
+    {
+     "brand": "Hillstone",
+     "name": "^HILLSTONE\\b"
+    },
+    {
+     "brand": "R+D Kitchen",
+     "name": "^R & D KITCHEN\\b"
+    },
+    {
+     "brand": "The Honor Bar",
+     "name": "^(THE )?HONOR BAR\\b"
+    },
+    {
+     "brand": "Houston's",
+     "name": "^HOUSTON S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Bloomin' Brands",
+   "owners": [
+    "^OUTBACK BEVERAGES",
+    "^CIGI BEVERAGES",
+    "^BONEFISH BEVERAGES",
+    "^FLEMING S BEVERAGES"
+   ],
+   "brands": [
+    {
+     "brand": "Outback Steakhouse",
+     "name": "^OUTBACK STEAK ?HOUS"
+    },
+    {
+     "brand": "Carrabba's",
+     "name": "^CARRAB+A ?S?\\b"
+    },
+    {
+     "brand": "Bonefish Grill",
+     "name": "^BONEFISH GRILL\\b"
+    },
+    {
+     "brand": "Fleming's",
+     "name": "^FLEMING ?S PRIME\\b"
+    }
+   ]
+  },
+  {
+   "name": "Hai Hospitality (Uchi)",
+   "brands": [
+    {
+     "brand": "Uchi",
+     "name": "^UCHI\\b"
+    },
+    {
+     "brand": "Uchiko",
+     "name": "^UCHIKO\\b"
+    },
+    {
+     "brand": "Uchiba",
+     "name": "^UCHIBA\\b"
+    },
+    {
+     "brand": "Loro",
+     "name": "^LORO\\b"
+    }
+   ]
+  },
+  {
+   "name": "MML Hospitality",
+   "brands": [
+    {
+     "brand": "Jeffrey's / Josephine House",
+     "name": "^JEFFREY S RESTAURANT\\b"
+    },
+    {
+     "brand": "Josephine House",
+     "name": "^JOSEPHINE HOUSE\\b"
+    },
+    {
+     "brand": "Clark's Oyster Bar",
+     "name": "^CLARK S (OYSTER BAR|HOUSTON)\\b"
+    },
+    {
+     "brand": "Perla's",
+     "name": "^PERLA S SEAFOOD\\b"
+    },
+    {
+     "brand": "Elizabeth Street Cafe",
+     "name": "^ELIZABETH STREET CAFE\\b"
+    },
+    {
+     "brand": "Pool Burger",
+     "name": "^POOL BURGER\\b"
+    },
+    {
+     "brand": "Swedish Hill",
+     "name": "^SWEDISH HILL\\b"
+    }
+   ]
+  },
+  {
+   "name": "M Crowd Restaurant Group",
+   "brands": [
+    {
+     "brand": "Mi Cocina",
+     "name": "^MI COCINA\\b"
+    },
+    {
+     "brand": "Taco Diner",
+     "name": "^TACO DINER\\b"
+    }
+   ]
+  },
+  {
+   "name": "Twin Hospitality Group",
+   "brands": [
+    {
+     "brand": "Twin Peaks",
+     "name": "^TWIN PEAKS\\b"
+    },
+    {
+     "brand": "Twin Peaks",
+     "name": "^TWIN RESTAURANT\\b"
+    },
+    {
+     "brand": "Smokey Bones",
+     "name": "^SMOKEY BONES\\b"
+    }
+   ]
+  },
+  {
+   "name": "Inspire Brands",
+   "owners": [
+    "^BLAZIN WINGS"
+   ],
+   "brands": [
+    {
+     "brand": "Buffalo Wild Wings",
+     "name": "^BUFFALO WILD WINGS\\b"
+    }
+   ]
+  },
+  {
+   "name": "Dine Brands (Applebee's)",
+   "brands": [
+    {
+     "brand": "Applebee's",
+     "name": "^APPLEBEE S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Ojos Locos",
+   "brands": [
+    {
+     "brand": "Ojos Locos Sports Cantina",
+     "name": "^OJOS LOCOS\\b"
+    }
+   ]
+  },
+  {
+   "name": "Little Woodrow's",
+   "brands": [
+    {
+     "brand": "Little Woodrow's",
+     "name": "^LITTLE WOODROW S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Pluckers",
+   "brands": [
+    {
+     "brand": "Pluckers Wing Bar",
+     "name": "^PLUCKERS\\b"
+    }
+   ]
+  },
+  {
+   "name": "Lupe Tortilla",
+   "brands": [
+    {
+     "brand": "Lupe Tortilla",
+     "name": "^LUPE TORTILLA\\b"
+    }
+   ]
+  },
+  {
+   "name": "Torchy's Tacos",
+   "brands": [
+    {
+     "brand": "Torchy's Tacos",
+     "name": "^TORCHY S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Hooters",
+   "brands": [
+    {
+     "brand": "Hooters",
+     "name": "^HOOTERS\\b"
+    }
+   ]
+  },
+  {
+   "name": "Bombshells",
+   "brands": [
+    {
+     "brand": "Bombshells",
+     "name": "^BOMBSHELLS\\b"
+    }
+   ]
+  },
+  {
+   "name": "BJ's Restaurants",
+   "brands": [
+    {
+     "brand": "BJ's Restaurant & Brewhouse",
+     "name": "^BJ S RESTAURANT\\b"
+    }
+   ]
+  },
+  {
+   "name": "Gloria's Latin Cuisine",
+   "brands": [
+    {
+     "brand": "Gloria's",
+     "name": "^GLORIA S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Bar Louie",
+   "brands": [
+    {
+     "brand": "Bar Louie",
+     "name": "^BAR LOUIE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Fuzzy's Taco Shop",
+   "brands": [
+    {
+     "brand": "Fuzzy's Taco Shop",
+     "name": "^FUZZY S TACO\\b"
+    }
+   ]
+  },
+  {
+   "name": "Hopdoddy",
+   "brands": [
+    {
+     "brand": "Hopdoddy Burger Bar",
+     "name": "^HOPDODDY\\b"
+    }
+   ]
+  },
+  {
+   "name": "Walk-On's",
+   "brands": [
+    {
+     "brand": "Walk-On's",
+     "name": "^WALK ON S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Gringo's Mexican Kitchen",
+   "brands": [
+    {
+     "brand": "Gringo's",
+     "name": "^GRINGO S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Truluck's",
+   "brands": [
+    {
+     "brand": "Truluck's",
+     "name": "^TRULUCK S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Del Frisco's Grille",
+   "brands": [
+    {
+     "brand": "Del Frisco's Grille",
+     "name": "^DEL FRISCO S GRILLE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Boomerjack's",
+   "brands": [
+    {
+     "brand": "Boomerjack's",
+     "name": "^BOOMERJACK S\\b"
+    }
+   ]
+  },
+  {
+   "name": "54th Street",
+   "brands": [
+    {
+     "brand": "54th Street",
+     "name": "^(54TH STREET|FIVE FOUR)\\b"
+    }
+   ]
+  },
+  {
+   "name": "Kirby Ice House",
+   "brands": [
+    {
+     "brand": "Kirby Ice House",
+     "name": "^KIRBY ICE HOUSE\\b"
+    }
+   ]
+  },
+  {
+   "name": "Whiskey River",
+   "brands": [
+    {
+     "brand": "Whiskey River",
+     "name": "^WHISKEY RIVER\\b"
+    }
+   ]
+  },
+  {
+   "name": "Wing Daddy's",
+   "brands": [
+    {
+     "brand": "Wing Daddy's",
+     "name": "^WING DADDY S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Cork & Pig Tavern",
+   "brands": [
+    {
+     "brand": "Cork & Pig Tavern",
+     "name": "^CORK & PIG\\b"
+    }
+   ]
+  },
+  {
+   "name": "Bob's Steak & Chop House",
+   "brands": [
+    {
+     "brand": "Bob's Steak & Chop House",
+     "name": "^BOB S STEAK\\b"
+    }
+   ]
+  },
+  {
+   "name": "Los Cucos Mexican Cafe",
+   "brands": [
+    {
+     "brand": "Los Cucos",
+     "name": "^LOS CUCOS\\b"
+    }
+   ]
+  },
+  {
+   "name": "Blue Goose Cantina",
+   "brands": [
+    {
+     "brand": "Blue Goose Cantina",
+     "name": "^BLUE GOOSE\\b"
+    }
+   ]
+  },
+  {
+   "name": "El Tiempo Cantina",
+   "brands": [
+    {
+     "brand": "El Tiempo Cantina",
+     "name": "^EL TIEMPO\\b"
+    }
+   ]
+  },
+  {
+   "name": "Tia Juanita's Fish Camp",
+   "brands": [
+    {
+     "brand": "Tia Juanita's",
+     "name": "^TIA JUANITA S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Willie's Grill & Icehouse",
+   "brands": [
+    {
+     "brand": "Willie's Grill & Icehouse",
+     "name": "^WILLIE S GRILL\\b"
+    }
+   ]
+  },
+  {
+   "name": "Parry's Pizzeria & Taphouse",
+   "brands": [
+    {
+     "brand": "Parry's Pizzeria",
+     "name": "^PARRY S PIZZ"
+    }
+   ]
+  },
+  {
+   "name": "Fish City Grill",
+   "brands": [
+    {
+     "brand": "Fish City Grill",
+     "name": "^FISH CITY GRILL\\b"
+    }
+   ]
+  },
+  {
+   "name": "P.F. Chang's",
+   "brands": [
+    {
+     "brand": "P.F. Chang's",
+     "name": "^P ?F CHANG S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Jack Allen's Kitchen",
+   "brands": [
+    {
+     "brand": "Jack Allen's Kitchen",
+     "name": "^JACK ALLEN S\\b"
+    }
+   ]
+  },
+  {
+   "name": "Lazy Dog",
+   "brands": [
+    {
+     "brand": "Lazy Dog",
+     "name": "^LAZY DOG\\b"
+    }
+   ]
+  },
+  {
+   "name": "J. Alexander's",
+   "brands": [
+    {
+     "brand": "J. Alexander's",
+     "name": "^J ALEXANDER S\\b"
+    }
+   ]
+  }
+ ]
+}

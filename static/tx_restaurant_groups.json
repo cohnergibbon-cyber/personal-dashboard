@@ -202,7 +202,8 @@
   {
    "name": "Pappas Restaurants",
    "owners": [
-    "^PAPPAS (RESTAURANTS|BAR B Q)"
+    "^PAPPAS (RESTAURANTS|BAR B Q)",
+    "^NATIONAL PIZZA RESTAURANTS\\b"
    ],
    "brands": [
     {
@@ -211,7 +212,7 @@
     },
     {
      "brand": "Pappasito's Cantina",
-     "name": "^PAPPASITO ?S\\b"
+     "name": "^PAPPASITO ?S\\b(?! ON THE BORDER)"
     },
     {
      "brand": "Pappas Bros. Steakhouse",
@@ -228,6 +229,27 @@
     {
      "brand": "Pappas Burger",
      "name": "^PAPPAS BURGER\\b"
+    },
+    {
+     "brand": "Little's Oyster Bar",
+     "name": "^(LITTLE PAPPAS SEAFOOD|(PAPPAS )?LITTLE S OYSTER)\\b"
+    },
+    {
+     "brand": "Little Pappasito's",
+     "name": "^LITTLE PAPPASITO ?S\\b"
+    },
+    {
+     "brand": "Pappas Delta Blues Smokehouse",
+     "name": "^PAPPAS DELTA BLUES\\b"
+    },
+    {
+     "brand": "Yia Yia's Greek Kitchen",
+     "name": "^YIA ?YIA ?S\\b"
+    },
+    {
+     "brand": "The Dot Coffee Shop",
+     "name": "^(THE )?DOT COFFEE SHOP\\b",
+     "owner": "^PAPPAS"
     }
    ]
   },

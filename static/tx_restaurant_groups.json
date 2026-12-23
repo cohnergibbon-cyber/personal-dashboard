@@ -1077,6 +1077,37 @@
    ]
   },
   {
+   "name": "Katz Bros. Hospitality",
+   "owners": [
+    "^RO & THELMA S\\b",
+    "^F&T CONCEPTS\\b",
+    "^KNOX STREET CONCEPTS\\b",
+    "^MIDWAY CONCEPTS\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Beverley's",
+     "name": "^BEVERLEY S\\b",
+     "owner": "^RO & THELMA"
+    },
+    {
+     "brand": "Clifton Club",
+     "name": "^CLIFTON CLUB\\b",
+     "owner": "^F&T CONCEPTS"
+    },
+    {
+     "brand": "Green Point Seafood",
+     "name": "^GREEN POINT\\b",
+     "owner": "^KNOX STREET CONCEPTS"
+    },
+    {
+     "brand": "Claremont",
+     "name": "^CLAREMONT\\b",
+     "owner": "^MIDWAY CONCEPTS"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

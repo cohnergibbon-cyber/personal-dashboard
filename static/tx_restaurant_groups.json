@@ -1040,6 +1040,43 @@
    ]
   },
   {
+   "name": "Big Dill Hospitality",
+   "owners": [
+    "^SAO (PRESTON|BELTLINE|OAK LAWN|GAYLORD|LAKEWOOD)\\b",
+    "^CHICA RITA\\b",
+    "^MSA BB\\b",
+    "^MARSHIE S\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Muchacho",
+     "name": "^MUCHAC?HO\\b",
+     "owner": "^(SAO |CHICA RITA)"
+    },
+    {
+     "brand": "Casa Brasa",
+     "name": "^CASA BRASA\\b"
+    },
+    {
+     "brand": "Maroma",
+     "name": "^(MAYA )?MARO[MN]A\\b",
+     "owner": "^SAO "
+    },
+    {
+     "brand": "Even Coast",
+     "name": "^EVEN COAST\\b"
+    },
+    {
+     "brand": "Whistle Britches",
+     "name": "^WHISTLE BRITCHES\\b"
+    },
+    {
+     "brand": "TiO Tacos al Carbon",
+     "name": "^TIO TACOS\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

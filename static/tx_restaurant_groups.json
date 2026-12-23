@@ -845,7 +845,7 @@
     {
      "brand": "Jeng Chi",
      "name": "^JENG CHI\\b",
-     "owner": "^LFR "
+     "owner": "^(LFR |JENG CHI FOODS)"
     },
     {
      "brand": "Del Toro BBQ",
@@ -1010,7 +1010,8 @@
     "^HG SPLY ",
     "^8020 RESTAURANT\\b",
     "^FC SUGAR\\b",
-    "^LEELA S THREE\\b"
+    "^LEELA S THREE\\b",
+    "^8020 VICTORY\\b"
    ],
    "brands": [
     {
@@ -1020,7 +1021,7 @@
     {
      "brand": "Hero",
      "name": "^HERO$",
-     "owner": "^HERO DALLAS"
+     "owner": "^(HERO DALLAS|8020 VICTORY)"
     },
     {
      "brand": "Culpepper Cattle Co.",

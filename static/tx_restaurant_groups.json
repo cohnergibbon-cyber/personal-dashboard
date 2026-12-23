@@ -1277,6 +1277,39 @@
    ]
   },
   {
+   "name": "PILF Restaurant Group",
+   "owners": [
+    "^CANE ROSSO ",
+    "^E SQUARED ENTERPRISES\\b",
+    "^ZOLI S ",
+    "^LAZYBOI KITCHEN\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Cane Rosso",
+     "name": "^(I[IL] )?CANE ROSSO\\b"
+    },
+    {
+     "brand": "Zoli's NY Pizza",
+     "name": "^ZOLI S\\b",
+     "owner": "^ZOLI S "
+    },
+    {
+     "brand": "Thunderbird Pies",
+     "name": "^THUNDERBIRD PIES\\b"
+    },
+    {
+     "brand": "Sidehustle Burgers",
+     "name": "^SIDE ?HUSTLE BURGER"
+    },
+    {
+     "brand": "Imperial Room",
+     "name": "^(THE )?IMPERIAL ROOM\\b",
+     "owner": "^CANE ROSSO"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

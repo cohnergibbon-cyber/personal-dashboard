@@ -142,7 +142,14 @@
     "^WILLIE G S POST OAK",
     "^SALTGRASS INC",
     "^DF BEVERAGE CORP",
-    "^RAINFOREST CAFE"
+    "^RAINFOREST CAFE",
+    "^DFRG BEVERAGE\\b",
+    "^JCS ACQUIS",
+    "^CATCH DALLAS UPTOWN\\b",
+    "^MCCORMICK & SCHMICK\\b",
+    "^BRICK HOUSE GALVESTON\\b",
+    "^THE OCEANAIRE\\b",
+    "^WILLIE G S GALVESTON\\b"
    ],
    "brands": [
     {
@@ -196,6 +203,47 @@
     {
      "brand": "Willie G's",
      "name": "^WILLIE G S\\b"
+    },
+    {
+     "brand": "Del Frisco's Grille",
+     "name": "^DEL FRISCO S GRILLE\\b"
+    },
+    {
+     "brand": "Joe's Crab Shack",
+     "name": "^JOE S CRAB SHACK\\b",
+     "owner": "^JCS ACQUIS"
+    },
+    {
+     "brand": "Catch",
+     "name": "^CATCH\\b",
+     "owner": "^CATCH DALLAS UPTOWN"
+    },
+    {
+     "brand": "McCormick & Schmick's",
+     "name": "^MCCORMICK & SCHMICK"
+    },
+    {
+     "brand": "The Oceanaire",
+     "name": "^(THE )?OCEANAIRE\\b"
+    },
+    {
+     "brand": "Brick House Tavern",
+     "name": "^BRICK HOUSE TAVERN\\b",
+     "owner": "^BRICK HOUSE GALVESTON"
+    },
+    {
+     "brand": "Babin's Seafood House",
+     "name": "^BABIN S\\b"
+    },
+    {
+     "brand": "Fish Tales",
+     "name": "^FISH TALES\\b",
+     "owner": "^LANDRY S"
+    },
+    {
+     "brand": "Fisherman's Wharf",
+     "name": "^FISHERMAN S WHARF\\b",
+     "owner": "^LANDRY S"
     }
    ]
   },
@@ -1310,6 +1358,35 @@
    ]
   },
   {
+   "name": "Brain Storm Shelter (Truck Yard)",
+   "owners": [
+    "^(AIN T MY FIRST RODEO|TRUCK YARD (RICHARDSON|ALLIANCE|NMTX)|STEAK ME HOME TONIGHT|LETS EADO IT)\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Truck Yard",
+     "name": "^TRUCK YARD\\b"
+    },
+    {
+     "brand": "Second Rodeo Brewing",
+     "name": "^SECOND RODEO\\b"
+    },
+    {
+     "brand": "Beard Science",
+     "name": "^BEARD SCIENCE\\b"
+    },
+    {
+     "brand": "Greenville Theater",
+     "name": "^GREENVILLE THEATER\\b"
+    },
+    {
+     "brand": "Limin' Lounge",
+     "name": "^LIMIN\\b",
+     "owner": "^(AIN T MY FIRST RODEO|TRUCK YARD (RICHARDSON|ALLIANCE|NMTX)|STEAK ME HOME TONIGHT|LETS EADO IT)\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "
@@ -1808,15 +1885,6 @@
     {
      "brand": "Truluck's",
      "name": "^TRULUCK S\\b"
-    }
-   ]
-  },
-  {
-   "name": "Del Frisco's Grille",
-   "brands": [
-    {
-     "brand": "Del Frisco's Grille",
-     "name": "^DEL FRISCO S GRILLE\\b"
     }
    ]
   },

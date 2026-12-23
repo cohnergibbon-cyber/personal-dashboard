@@ -1143,6 +1143,40 @@
    ]
   },
   {
+   "name": "So Clutch Group",
+   "owners": [
+    "^(DAYS OF GOLD|EVERYBODY WANTS SOME|UNCHAINED|80TH GROUP|LIGHT UP THE SKY) LLC"
+   ],
+   "brands": [
+    {
+     "brand": "Sporting Club",
+     "name": "^SPORTING CLUB\\b",
+     "owner": "^(DAYS OF GOLD|EVERYBODY WANTS SOME|UNCHAINED|80TH GROUP|LIGHT UP THE SKY) LLC"
+    },
+    {
+     "brand": "Vice Park",
+     "name": "^VICE PARK\\b"
+    },
+    {
+     "brand": "Concrete Cowboy",
+     "name": "^CONCRETE COWBOY\\b"
+    },
+    {
+     "brand": "Willow",
+     "name": "^WILLOW (AUSTIN|COUNTRY BAR)\\b",
+     "owner": "^(DAYS OF GOLD|EVERYBODY WANTS SOME|UNCHAINED|80TH GROUP|LIGHT UP THE SKY) LLC"
+    },
+    {
+     "brand": "Friends Only",
+     "name": "^FRIENDS ONLY\\b"
+    },
+    {
+     "brand": "Johnny Cabron's",
+     "name": "^JOHNNY CABRON\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

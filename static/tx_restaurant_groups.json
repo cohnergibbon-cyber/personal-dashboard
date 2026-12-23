@@ -1177,6 +1177,84 @@
    ]
   },
   {
+   "name": "Milkshake Concepts",
+   "owners": [
+    "^MS (GP |ATWELL|EPIC|SWISS GOOD LATIMER)",
+    "^VIDORRA (VOP|GRAPEVINE|ROCKWALL)\\b",
+    "^SERIOUS (PIZZA|FTW)\\b",
+    "^BV ADDISON STIRR\\b",
+    "^STIRR DALLAS\\b",
+    "^FINCH MBS\\b",
+    "^CTRL ROOM\\b"
+   ],
+   "brands": [
+    {
+     "brand": "Vidorra",
+     "name": "^VIDORRA\\b"
+    },
+    {
+     "brand": "STIRR",
+     "name": "^STIRR\\b"
+    },
+    {
+     "brand": "The Finch",
+     "name": "^(THE )?FINCH\\b",
+     "owner": "^(MS GP FINCH|FINCH MBS)"
+    },
+    {
+     "brand": "Saaya",
+     "name": "^SAAYA\\b"
+    },
+    {
+     "brand": "Control Room",
+     "name": "^CONTROL ROOM\\b",
+     "owner": "^CTRL ROOM"
+    },
+    {
+     "brand": "Serious Pizza",
+     "name": "^SERIOUS PIZZA\\b"
+    },
+    {
+     "brand": "Serious Eats",
+     "name": "^SERIOUS EATS\\b",
+     "owner": "^MS GP"
+    },
+    {
+     "brand": "Paparazzi Chophouse",
+     "name": "^PAPARAZZI\\b",
+     "owner": "^MS EPIC"
+    },
+    {
+     "brand": "The Dippy Egg",
+     "name": "^THE DIPPY EGG\\b"
+    }
+   ]
+  },
+  {
+   "name": "Bonnell's Restaurant Group",
+   "owners": [
+    "^J B S FINE TEXAS CUISINE\\b",
+    "^BUFFALO (3RD|SUNDANCE)\\b",
+    "^E & J BUFFALO BROTHERS\\b",
+    "^WATERS RESTAURANT LLC"
+   ],
+   "brands": [
+    {
+     "brand": "Bonnell's",
+     "name": "^BONNELL S\\b"
+    },
+    {
+     "brand": "Buffalo Bros",
+     "name": "^BUFFALO BROS\\b",
+     "owner": "^(BUFFALO (3RD|SUNDANCE)|E & J BUFFALO)"
+    },
+    {
+     "brand": "Waters",
+     "name": "^WATERS RESTAURANT\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

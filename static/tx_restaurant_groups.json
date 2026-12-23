@@ -1108,6 +1108,41 @@
    ]
   },
   {
+   "name": "Free Range Concepts",
+   "owners": [
+    "^BOWL & BARREL (LLC|LIQUOR)\\b",
+    "^FR (FITZHUGH|COLONY)\\b",
+    "^FREE RANGE (CONCEPTS|GALLERIA)\\b"
+   ],
+   "brands": [
+    {
+     "brand": "The Rustic",
+     "name": "^THE RUSTIC\\b",
+     "owner": "^(FR |FREE RANGE)"
+    },
+    {
+     "brand": "Bowl & Barrel",
+     "name": "^BOWL (&|AND) BARREL\\b"
+    },
+    {
+     "brand": "Joe Leo",
+     "name": "^JOE LEO\\b"
+    },
+    {
+     "brand": "The General Public",
+     "name": "^THE GENERAL PUBLIC\\b"
+    },
+    {
+     "brand": "Birdies Icehouse",
+     "name": "^BIRDIES ICEHOUSE\\b"
+    },
+    {
+     "brand": "MUTTS Canine Cantina",
+     "name": "^MUTTS CANINE\\b"
+    }
+   ]
+  },
+  {
    "name": "The Cheesecake Factory / Fox Restaurant Concepts",
    "owners": [
     "^FRC "

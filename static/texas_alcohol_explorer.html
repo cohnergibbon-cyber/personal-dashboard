@@ -539,10 +539,17 @@ tbody tr:active td:nth-child(1), tbody tr:active td:nth-child(2) { background: v
 
     <div class="fcard">
       <div class="section-label">Filters</div>
-      <div style="display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-bottom:12px;">
-        <div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+        <div style="grid-column:1 / -1">
           <div class="flabel">City</div>
           <select id="gr-city" class="sel" style="width:100%" onchange="grRender()"></select>
+        </div>
+        <div>
+          <div class="flabel">Groups</div>
+          <select id="gr-kind" class="sel" style="width:100%" onchange="grRender()">
+            <option value="all">All groups &amp; chains</option>
+            <option value="multi">Multi-brand groups only</option>
+          </select>
         </div>
         <div>
           <div class="flabel">Show</div>
@@ -2419,6 +2426,7 @@ function runGroups() {
 function clearGroups() {
   document.getElementById('gr-city').value = '';
   document.getElementById('gr-top').value = '25';
+  document.getElementById('gr-kind').value = 'all';
   grVenues = null; grRanked = []; grOpen = {};
   ['gr-m-groups','gr-m-locs','gr-m-sales','gr-m-share'].forEach(function(id) { document.getElementById(id).textContent = '—'; });
   ['gr-m-groups-sub','gr-m-locs-sub','gr-m-sales-sub','gr-m-share-sub'].forEach(function(id) { document.getElementById(id).textContent = ''; });
@@ -2430,11 +2438,13 @@ function clearGroups() {
 
 function grCompute() {
   var city = document.getElementById('gr-city').value;
-  var groups = {}, auto = {}, total = 0, seenAddr = {};
+  var groups = {}, auto = {}, total = 0, seenAddr = {}, allBrands = {};
+  var kind = (document.getElementById('gr-kind') || {}).value || 'all';
   grVenues.forEach(function(v) {
     var c = String(v.location_city || '').toUpperCase().trim();
-    if (city && c !== city && !(city === 'FORT WORTH' && c === 'FT WORTH')) return;
     var cls = grClassify(v);
+    if (cls.group && cls.brand) (allBrands[cls.group] || (allBrands[cls.group] = {}))[cls.brand] = 1;   // brands open anywhere in Texas
+    if (city && c !== city && !(city === 'FORT WORTH' && c === 'FT WORTH')) return;
     // brand-name matches always count; everything else only when it is a restaurant / bar
     var isRest = vtGetType(v.location_name, v.taxpayer_name, vtKeyOf(v.location_address, v.location_city, v.location_zip)) === 'restaurant';
     if (!(cls.how === 'brand' || isRest)) return;
@@ -2463,6 +2473,7 @@ function grCompute() {
     g.other = Object.keys(g.otherMap).length;
   });
   var list = Object.keys(groups).map(function(k) { return groups[k]; }).filter(function(g) {
+    if (kind === 'multi' && (g.auto || Object.keys(allBrands[g.name] || {}).length < 2)) return false;
     return !g.auto || g.locs.length >= GR_MIN_BRAND_LOCS;
   });
   list.forEach(function(g) {
